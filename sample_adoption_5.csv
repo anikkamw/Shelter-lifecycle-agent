@@ -1,0 +1,6 @@
+id,intakedate,intakereason,istransfer,sheltercode,identichipnumber,animalname,breedname,basecolour,speciesname,animalage,sexname,location,movementdate,movementtype,istrial,returndate,returnedreason,deceaseddate,deceasedreason,diedoffshelter,puttosleep,isdoa
+15801,11/28/2009 0:00,Moving,0,C09115463,0A115D7358,Jadzia,Domestic Short Hair,Tortie,Cat,9 years 2 months.,Female,Adoptable Cat Glass Colony,5/13/2017 0:00,Adoption,0,,Stray,,Died in care,0,0,0
+15932,12/8/2009 0:00,Moving,0,D09125594,0A11675477,Gonzo,German Shepherd Dog/Mix,Tan,Dog,9 years 1 month.,Male,Adoptable Dogs,4/24/2017 0:00,Adoption,0,,Stray,,Died in care,0,0,0
+30812,1/11/2013 0:00,Abandoned,0,C1301091,0A13403D4D,Pretty Girl,Domestic Short Hair,Dilute tortoiseshell,Cat,8 years 11 months.,Female,Stray Cats,4/18/2017 0:00,Foster,0,5/29/2018 0:00,Stray,,Died in care,0,0,0
+31469,3/26/2013 0:00,Incompatible with owner lifestyle,0,D1303720,981000000000000,Bonnie,Basenji/Mix,Brown and White,Dog,5 years 11 months.,Female,Stray Dogs Beta,3/30/2013 0:00,Adoption,0,5/8/2017 0:00,Incompatible with owner lifestyle,,Died in care,0,0,0
+47319,2/5/2017 0:00,Rabies Monitoring,0,D17021329,,Louise Vada,Pitbull,Black,Dog,3 years 2 months.,Female,Stray Dogs Theta,4/5/2017 0:00,Reclaimed,0,,Stray,,Died in care,0,0,0
